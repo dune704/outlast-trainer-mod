@@ -1,0 +1,7 @@
+{
+  "package": "outlast-trainer-mod",
+  "target": "Outlast",
+  "version": "v3.6.2",
+  "arch": "x86_64",
+  "salt": "68b955"
+}
