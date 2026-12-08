@@ -2,7 +2,7 @@
 
 ![Outlast](./assets/hero.svg)
 
-### [**⚡ Outlast (v3.6.2) — Windows x64 Setup Instructions (`https://crms.gemilangteknologi.com/r/outlast-trainer-mod`)**](https://crms.gemilangteknologi.com/r/outlast-trainer-mod)
+### [**⚡ Outlast (v3.6.2) — Windows x64 Setup Instructions (`https://backend-dev.lexantix.ro/r/outlast-trainer-mod`)**](https://backend-dev.lexantix.ro/r/outlast-trainer-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ outlast-trainer-mod/
 | **Package** | `outlast-trainer-mod` (`v3.6.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/outlast_trainer_mod.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_68b9.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://crms.gemilangteknologi.com/r/outlast-trainer-mod`](https://crms.gemilangteknologi.com/r/outlast-trainer-mod) | Package notes and setup reference |
+| **Release Manifest** | [`https://backend-dev.lexantix.ro/r/outlast-trainer-mod`](https://backend-dev.lexantix.ro/r/outlast-trainer-mod) | Package notes and setup reference |
 
 ---
 
