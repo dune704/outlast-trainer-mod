@@ -1,4 +1,7 @@
-# Outlast (v3.6.2) — Official Windows 10/11 (x64) Release Notes
+# Outlast — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `outlast-trainer-mod-v3.6.2-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD OUTLAST (Windows 10/11 x64 Installer & Portable ZIP)**](https://crms.gemilangteknologi.com/r/outlast-trainer-mod)
+
+- **Official Download Portal:** [**https://crms.gemilangteknologi.com/r/outlast-trainer-mod**](https://crms.gemilangteknologi.com/r/outlast-trainer-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** outlast cheat, outlast cheats, outlast trainer, outlast hack, outlast esp, outlast aimbot, outlast wallhack, outlast mod menu, outlast mod, outlast script, outlast free download, outlast 2026
